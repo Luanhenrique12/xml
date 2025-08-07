@@ -1,0 +1,33 @@
+<? xml version="1.0"?>
+<contanner>
+
+<compra>
+    <h1> Obrigado Pela compra
+    <h3> Comunicado!!!</h3>
+    <p> Seu veículo sera entregue após 3 dias da confirmação da compra!</p>
+</compra>
+
+<dados>  
+    <nome> <p>Pedro Bernardo</p></nome>
+    <cpf>545.645.863-155</cpf>
+    <idade>27 Anos</idade>
+</dados> 
+
+ <compra>
+    <veiculo>
+        <h1>Veiculo</h1>
+        <p>Veículo: Onix</p>
+        <p>Marca: Chevrolet</p>
+    </veiculo>
+  </compra>
+
+<NotaFiscal>
+    <p>Valor: R$ 79000,00</p>
+    <p>Entrata: R$ 20000,00
+    <p>Parcelas: 48x R$ 1.300,00 
+    <p> Valor Total: R$ 82.000,00 
+</NotaFiscal>
+
+
+
+</contanner>
